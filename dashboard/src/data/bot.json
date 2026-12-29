@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-29T16:32:17+00:00",
+  "generated_at": "2026-12-29T23:01:59+00:00",
   "totals": {
-    "posts": 12659,
-    "off_beat": 4777,
-    "evidence_searched": 7882,
-    "evidence_found": 5621,
+    "posts": 12756,
+    "off_beat": 4801,
+    "evidence_searched": 7955,
+    "evidence_found": 5684,
     "notes_written": 97,
     "submitted": 97
   },
   "funnel": [
     {
       "label": "Eligible posts seen",
-      "count": 12659
+      "count": 12756
     },
     {
       "label": "On-beat (US politics)",
-      "count": 7882
+      "count": 7955
     },
     {
       "label": "Evidence found",
-      "count": 5621
+      "count": 5684
     },
     {
       "label": "Note drafted",
@@ -529,33 +529,33 @@
     },
     {
       "day": "2026-12-29",
-      "posts": 197,
+      "posts": 294,
       "submitted": 1,
       "queued": 0,
-      "refused": 196,
+      "refused": 293,
       "errors": 0
     }
   ],
   "refusal_buckets": [
     {
       "bucket": "Off-beat (not US politics)",
-      "count": 4777
+      "count": 4801
     },
     {
       "bucket": "Opus declined to write",
-      "count": 3294
+      "count": 3320
     },
     {
       "bucket": "Other",
-      "count": 2342
+      "count": 2355
     },
     {
       "bucket": "Picker: candidate doesn't match claim",
-      "count": 2016
+      "count": 2049
     },
     {
       "bucket": "URL validator rejected (hallucination guard)",
-      "count": 105
+      "count": 106
     },
     {
       "bucket": "No fact-check found",
@@ -573,11 +573,11 @@
     },
     {
       "tier": "self_fact_check",
-      "count": 2254
+      "count": 2310
     },
     {
       "tier": "ifcn_verified",
-      "count": 704
+      "count": 711
     }
   ],
   "notes": [
@@ -2141,254 +2141,254 @@
   ],
   "recent_refusals": [
     {
-      "post_id": "2137581021298106400",
-      "post_url": "https://x.com/i/web/status/2137581021298106400",
-      "created_at": "2026-12-29T16:32:15+00:00",
-      "post_text": "Trump's attack on Cuba is illegal. Congress did not authorize it, and Americans do not want another war.\n\nNearly 40,000 Cubans call the Las Vegas area home and their loved ones have endured decades of dictatorship. The Cuban people should decide what comes next, not Donald Trump.",
+      "post_id": "2137857428779909238",
+      "post_url": "https://x.com/i/web/status/2137857428779909238",
+      "created_at": "2026-12-29T22:59:52+00:00",
+      "post_text": "Russian Foreign Minister Lavrov in closed door meetings has demanded NATO return to its 1997 borders as a key demand in Ukraine war negotiations effectively demanding the exclusion and withdrawal of troops from Poland, Finland, Estonia, Lithuania and Latvia and Romania. \n\nWhat...",
       "refusal_bucket": "Opus declined to write",
       "refusal_reason": "Model declined.",
       "evidence_tier": "self_fact_check",
-      "evidence_publisher": "NPR"
+      "evidence_publisher": "Bloomberg"
     },
     {
-      "post_id": "2137585365599056134",
-      "post_url": "https://x.com/i/web/status/2137585365599056134",
-      "created_at": "2026-12-29T16:32:11+00:00",
-      "post_text": "WARNING\u26a0\ufe0f: A time traveler was just found on \ud835\udd4f.\n\nIn 2012, she predicted ChatGPT.\n\nAnd warned us about AI. https://t.co/UOqhxDZL4i",
-      "refusal_bucket": "Other",
-      "refusal_reason": "Opinion filter: Opinion score 6/10 (rejected at >=4). The note cites Snopes but hedges with 'likely' and 'suggests' and draws an inference about the poster's intended meaning beyond what a direct citation states. Flagged: 'likely not a prediction', 'Evidence suggests', 'was using Indonesian slang'",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "Snopes"
+      "post_id": "2137581666378108969",
+      "post_url": "https://x.com/i/web/status/2137581666378108969",
+      "created_at": "2026-12-29T22:59:51+00:00",
+      "post_text": "did you guys know that every human being alive today descends from african populations???? basically, without black people humanity wouldnt exist because it quite literally started with us.",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "ifcn_verified",
+      "evidence_publisher": "PolitiFact"
     },
     {
-      "post_id": "2137489540084285906",
-      "post_url": "https://x.com/i/web/status/2137489540084285906",
-      "created_at": "2026-12-29T16:32:10+00:00",
-      "post_text": "KINGDOM HEARTS IV is reportedly replacing HALEY JOEL OSMENT as the English voice of Sora, ending his 24 year run with the character before the game launches in late 2027 on PS5, Xbox Series X, Switch 2 and PC.\nStudio insiders say Tetsuya Nomura pushed Square Enix and Disney for a https://t.co/W6OOxdUuV9",
+      "post_id": "2137650362941161486",
+      "post_url": "https://x.com/i/web/status/2137650362941161486",
+      "created_at": "2026-12-29T22:59:50+00:00",
+      "post_text": "Kathryn Turner the head of product development at M&amp;S and her team posted this on TikTok.\n\nAn all white team in the middle of London is insane! https://t.co/EUfk4TOO8T",
       "refusal_bucket": "Picker: candidate doesn't match claim",
       "refusal_reason": "Fact checks found, but none directly address this post's claim.",
       "evidence_tier": "self_fact_check",
       "evidence_publisher": "Washington Post"
     },
     {
-      "post_id": "2137590344787394938",
-      "post_url": "https://x.com/i/web/status/2137590344787394938",
-      "created_at": "2026-12-29T16:32:06+00:00",
-      "post_text": "This is Ryan Dickson. He was the field judge in yesterday\u2019s Chiefs-49ers game who called consecutive questionable penalties against the 49ers to wipe out big plays. He was stationed on the Chiefs sideline near Andy Reid when he made the calls. https://t.co/9ZsGiyhsnu",
-      "refusal_bucket": "Picker: candidate doesn't match claim",
-      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "nbcnews.com"
-    },
-    {
-      "post_id": "2137702084858290361",
-      "post_url": "https://x.com/i/web/status/2137702084858290361",
-      "created_at": "2026-12-29T16:31:57+00:00",
-      "post_text": "I just got off a call with my colleagues on the President\u2019s strikes on Cuba. Here\u2019s what we know:\u2028\u20281. The President did not notify my colleagues \u2014 Democrat or Republican alike \u2014 ahead of the strikes. \u20282. House Democrats are committed to quickly advancing a War Powers https://t.co/1n3I1Pqjqp",
-      "refusal_bucket": "Opus declined to write",
-      "refusal_reason": "Model declined.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "nbcnews.com"
-    },
-    {
-      "post_id": "2137568952087728273",
-      "post_url": "https://x.com/i/web/status/2137568952087728273",
-      "created_at": "2026-12-29T16:31:57+00:00",
-      "post_text": "We are actively monitoring the situation in Cuba after the US military strikes.\n\nWe call for maximum restraint, rapid de-escalation and respect for international law, including the UN Charter. \n\nWe urge all parties to avoid further military escalation and pursue diplomatic",
-      "refusal_bucket": "Opus declined to write",
-      "refusal_reason": "Model declined.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "cbsnews.com"
-    },
-    {
-      "post_id": "2137277340904456455",
-      "post_url": "https://x.com/i/web/status/2137277340904456455",
-      "created_at": "2026-12-29T16:31:55+00:00",
-      "post_text": "NLE Choppa forgot Adin Ross was live and started getting FREAKY with his girl \ud83d\udc80 https://t.co/xOkCjFK6is",
-      "refusal_bucket": "Other",
-      "refusal_reason": "No specific falsifiable claim in post text: The post names people and an event, but the claim that NLE Choppa got intimate on a stream depends on a link to unseen media, and the text alone makes no verifiable assertion beyond an emoji-laden reaction.",
-      "evidence_tier": null,
-      "evidence_publisher": null
-    },
-    {
-      "post_id": "2137612898016829617",
-      "post_url": "https://x.com/i/web/status/2137612898016829617",
-      "created_at": "2026-12-29T16:31:53+00:00",
-      "post_text": "The author, who serves as an executive producer on the HBO show, joked about trans people dying and being run over amid the release of the TV adaptation. https://t.co/4MwPoG8pAE",
-      "refusal_bucket": "Opus declined to write",
-      "refusal_reason": "Model declined.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "Snopes"
-    },
-    {
-      "post_id": "2137582809376063760",
-      "post_url": "https://x.com/i/web/status/2137582809376063760",
-      "created_at": "2026-12-29T16:31:50+00:00",
-      "post_text": "America is now \u201cmowing the lawn\u201d in the Caribbean, asserting a right to attack any country, no matter how weak, that is unfriendly to Washington and makes basic military equipment. The Israelification of U.S. foreign policy.",
-      "refusal_bucket": "Picker: candidate doesn't match claim",
-      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "cbsnews.com"
-    },
-    {
-      "post_id": "2137316161758843123",
-      "post_url": "https://x.com/i/web/status/2137316161758843123",
-      "created_at": "2026-12-29T16:31:49+00:00",
-      "post_text": "in all seriousness we need to start shaming &amp; othering americans the way we do Israelis. \u201cim not responsible for my government\u201d. yes you are. you have been complacent with US militarism &amp; conquest way too long. evil lib fks",
-      "refusal_bucket": "Other",
-      "refusal_reason": "No specific falsifiable claim in post text: The post is opinion and exhortation calling for shaming Americans and asserting moral blame for US militarism, with no specific, checkable factual assertion about a named subject.",
-      "evidence_tier": null,
-      "evidence_publisher": null
-    },
-    {
-      "post_id": "2137667276232945942",
-      "post_url": "https://x.com/i/web/status/2137667276232945942",
-      "created_at": "2026-12-29T16:31:48+00:00",
-      "post_text": "Mind you. Simu Liu was comparing homosexuality to pedophilia saying that biologically they were equal. https://t.co/uYGqkpwO0Y",
-      "refusal_bucket": "Picker: candidate doesn't match claim",
-      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "nbcnews.com"
-    },
-    {
-      "post_id": "2137601878531645563",
-      "post_url": "https://x.com/i/web/status/2137601878531645563",
-      "created_at": "2026-12-29T16:31:48+00:00",
-      "post_text": "calling Black women animals because you dislike how they dance isn\u2019t a critique of manners; it\u2019s dehumanisation. white entitlement is thinking your personal disgust gives you the right to strip Black women of their dignity. keep your respectability lecture. https://t.co/CmxzNPLpsb",
-      "refusal_bucket": "Off-beat (not US politics)",
-      "refusal_reason": "Off-beat: The post is primarily moral argument and opinion about dehumanisation and dignity, with no specific checkable factual claim about events, statistics, or named parties.",
-      "evidence_tier": null,
-      "evidence_publisher": null
-    },
-    {
-      "post_id": "2137521630133858327",
-      "post_url": "https://x.com/i/web/status/2137521630133858327",
-      "created_at": "2026-12-29T16:31:47+00:00",
-      "post_text": "It really is striking how the Cubans celebrating the US attack on their country are whiter than a Nordic tourism ad.\n\nThese are the people we're meant to believe are the \"real voice of Cuba\" \u2014 those who woke up at 4 AM to flock to what's basically a Spanish-language Trump rally https://t.co/3p2lALyNEj https://t.co/N9f7DVIX0E",
-      "refusal_bucket": "URL validator rejected (hallucination guard)",
-      "refusal_reason": "url_liveness: HTTP 403",
-      "evidence_tier": "ifcn_verified",
-      "evidence_publisher": "AFP Fact Check"
-    },
-    {
-      "post_id": "2137616484050649222",
-      "post_url": "https://x.com/i/web/status/2137616484050649222",
-      "created_at": "2026-12-29T16:31:43+00:00",
-      "post_text": "Cuba is poor not because of socialism, because of US blockade since 1962.\n\n60+ years embargo, $170 billion loss, banned from trade, medicine, fuel, banking. Even food ships punished. \n\nStrangle a country, then call it failed. That's imperialism. https://t.co/k51EqC7KPO",
-      "refusal_bucket": "Opus declined to write",
-      "refusal_reason": "Model declined.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "cbsnews.com"
-    },
-    {
-      "post_id": "2137690318241722616",
-      "post_url": "https://x.com/i/web/status/2137690318241722616",
-      "created_at": "2026-12-29T16:31:42+00:00",
-      "post_text": "IRS just hit Nick Cannon with a $6.6 million tax lien. \n\nWhich means he is probably broke. \n\nThis is the scenario of the worst case.",
+      "post_id": "2137653896025641113",
+      "post_url": "https://x.com/i/web/status/2137653896025641113",
+      "created_at": "2026-12-29T22:59:44+00:00",
+      "post_text": "This is in Cuba\u2026\u2026 this is the healthcare Bernie Sanders wants for America.   https://t.co/pcFksl9BBy",
       "refusal_bucket": "Picker: candidate doesn't match claim",
       "refusal_reason": "Fact checks found, but none directly address this post's claim.",
       "evidence_tier": "ifcn_verified",
       "evidence_publisher": "PolitiFact"
     },
     {
-      "post_id": "2137671581425950928",
-      "post_url": "https://x.com/i/web/status/2137671581425950928",
-      "created_at": "2026-12-29T16:31:34+00:00",
-      "post_text": "\u201cThe Wire\u201d cast is speaking out after a woman threatened to call the police during their Season 4 reunion photoshoot for Variety in Harlem:\n\n\u201cToo often, especially in America, Black men are stereotyped as aggressive, angry or ill-intentioned,\u201d actor Julito McCullum tells Variety. https://t.co/zZooFYwwBT",
-      "refusal_bucket": "Picker: candidate doesn't match claim",
-      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "cbsnews.com"
-    },
-    {
-      "post_id": "2137397042704269655",
-      "post_url": "https://x.com/i/web/status/2137397042704269655",
-      "created_at": "2026-12-29T16:31:32+00:00",
-      "post_text": "Niggas can\u2019t keep their hands out of hoyo\u2019s food shameless corporation https://t.co/NlEklPzjdi",
-      "refusal_bucket": "Off-beat (not US politics)",
-      "refusal_reason": "Off-beat: The post is a slur-laden, vague complaint about people taking food with no specific, checkable factual claim.",
+      "post_id": "2137690754747134136",
+      "post_url": "https://x.com/i/web/status/2137690754747134136",
+      "created_at": "2026-12-29T22:59:43+00:00",
+      "post_text": "Let me piss off a few people. I used to do it a lot back in the day. Now I'm an old geezer but I still have something to say: \n\nI'm actually sick of hearing people spouting off about Trump attacking Cuba. Let me explain it to you simply so your slow little minds be it politician https://t.co/N58N0qGSxY",
+      "refusal_bucket": "Other",
+      "refusal_reason": "No specific falsifiable claim in post text: The post is opinionated commentary that gestures at 'Trump attacking Cuba' without stating a specific checkable assertion in its text, and the explanation depends on an unseen link.",
       "evidence_tier": null,
       "evidence_publisher": null
     },
     {
-      "post_id": "2137556156809654568",
-      "post_url": "https://x.com/i/web/status/2137556156809654568",
-      "created_at": "2026-12-29T16:31:32+00:00",
-      "post_text": "My father was pro-Fidel and pro-Che when the revolution took off in 1959.\nHe was penniless, and he bought into what they were selling.\nCastro and Che blamed the rich, like my wealthy mother, for the suffering of the poor.\nThey promised to make things more \u201cequal,\u201d and my dad https://t.co/c0wqVr3a6s",
+      "post_id": "2137188732839039346",
+      "post_url": "https://x.com/i/web/status/2137188732839039346",
+      "created_at": "2026-12-29T22:59:42+00:00",
+      "post_text": "I called XRP before it pumped 800% \n\nMany are once again losing faith in XRP\n\nThat\u2019s the purpose of this correction,\n\nIt\u2019s a transfer of wealth from the impatient to the patient.\n\nXRP is ready to surprise everyone once again\u2026\n\nThat\u2019s all I\u2019m going to say.\n\nIf you still haven\u2019t https://t.co/HJN0lP3KWR https://t.co/MzwGIOM51M",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "cnbc.com"
+    },
+    {
+      "post_id": "2137749407957430399",
+      "post_url": "https://x.com/i/web/status/2137749407957430399",
+      "created_at": "2026-12-29T22:59:41+00:00",
+      "post_text": "The $10 million parking scam that lasted 20 years \ud83d\ude33\n\nA man charged drivers $10 to park at a zoo for two decades. Nobody questioned it until he took one day off. https://t.co/Za4V0k5B5m",
+      "refusal_bucket": "Other",
+      "refusal_reason": "Hallucination check: The article body only mentions the Bristol Zoo Gardens scam story in a truncated question, so the note's specific details beyond that are not verifiable from the evidence. (unsupported: ['Bristol Zoo Gardens', 'collecting fees from visitors for years'])",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "Lead Stories"
+    },
+    {
+      "post_id": "2137468562809782667",
+      "post_url": "https://x.com/i/web/status/2137468562809782667",
+      "created_at": "2026-12-29T22:59:35+00:00",
+      "post_text": "Look at how Cubans are living under a brutal dictatorship, surrounded by chaos and repression. Oh wait, that's not Cuba, that's Philadelphia, in the United States under Donald Trump. https://t.co/zF8kMtiMwx",
+      "refusal_bucket": "Opus declined to write",
+      "refusal_reason": "Model declined.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "Lead Stories"
+    },
+    {
+      "post_id": "2137623176356172116",
+      "post_url": "https://x.com/i/web/status/2137623176356172116",
+      "created_at": "2026-12-29T22:59:35+00:00",
+      "post_text": "Oops \ud83d\ude2c \ud83d\udc95 \n#Sonicart #SonicTheHedgehog #AmyRose #Sonamy https://t.co/IshutApeqe",
+      "refusal_bucket": "Off-beat (not US politics)",
+      "refusal_reason": "Off-beat: The post is an emoji-and-hashtag reaction with no specific checkable factual claim, only a vague 'Oops' and fan-art tags.",
+      "evidence_tier": null,
+      "evidence_publisher": null
+    },
+    {
+      "post_id": "2137809537306435980",
+      "post_url": "https://x.com/i/web/status/2137809537306435980",
+      "created_at": "2026-12-29T22:59:35+00:00",
+      "post_text": "Cuba has one of the most successful health care programs in the developing world. The state operates health care through the Ministry of Public Health, and it\u2019s available to everyone free of charge.\n\nBeing healthy and alive sounds far more free than being denied those rights by",
       "refusal_bucket": "Picker: candidate doesn't match claim",
       "refusal_reason": "Fact checks found, but none directly address this post's claim.",
       "evidence_tier": "ifcn_verified",
       "evidence_publisher": "PolitiFact"
     },
     {
-      "post_id": "2137525780296933590",
-      "post_url": "https://x.com/i/web/status/2137525780296933590",
-      "created_at": "2026-12-29T16:31:32+00:00",
-      "post_text": "Cuba. Now. https://t.co/Gpdb0zZWrO",
+      "post_id": "2137908105870512259",
+      "post_url": "https://x.com/i/web/status/2137908105870512259",
+      "created_at": "2026-12-29T22:59:35+00:00",
+      "post_text": "\ud83d\udea8 BREAKING: A Trump administration source confirms Cuba's attack drones \"DEFINITELY CAME FROM IRAN\" \u2014 Fox News\n\nThe Democrats want us to think this is NOT A PROBLEM \u203c\ufe0f\n\nPRESIDENT TRUMP: \"Unmanned underwater attack systems, including systems that were unbelievably sophisticated, https://t.co/ycGdXyvpn0",
+      "refusal_bucket": "Opus declined to write",
+      "refusal_reason": "Model declined.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "The Hill"
+    },
+    {
+      "post_id": "2136676074398380465",
+      "post_url": "https://x.com/i/web/status/2136676074398380465",
+      "created_at": "2026-12-29T22:59:31+00:00",
+      "post_text": "The \"tolerant and progressive\" crowd hates #JKRowling (#HarryPotter) for exercising freedom of speech, yet they let #NeilGaiman (#TheSandman, #Coraline, #GoodOmens) go unpunished for his sexual abuses because he supports a questionable community. https://t.co/ZTZBNomZEf",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "Washington Post"
+    },
+    {
+      "post_id": "2137770082847928344",
+      "post_url": "https://x.com/i/web/status/2137770082847928344",
+      "created_at": "2026-12-29T22:59:31+00:00",
+      "post_text": "My Speculations About Amethyst.\n\n&gt;&gt; She knows Rover from the past.\n&gt;&gt; Another very special someone Rover apparently forgot about.\n&gt;&gt; Next main character to receive the premium Rover treatment.\n&gt;&gt; She'll get 3 hours of romantic development while Cairn gets 20 minutes of https://t.co/5tD3hXh2Rp",
       "refusal_bucket": "Off-beat (not US politics)",
-      "refusal_reason": "Off-beat: The post is a bare one-word reaction with a link and no specific factual assertion that can be checked.",
+      "refusal_reason": "Off-beat: The post is mostly fan speculation and opinion about a fictional game character's storyline, with no concrete checkable factual claim about the real world beyond a vague, subjective remark about screen time.",
       "evidence_tier": null,
       "evidence_publisher": null
     },
     {
-      "post_id": "2137347926670410079",
-      "post_url": "https://x.com/i/web/status/2137347926670410079",
-      "created_at": "2026-12-29T16:31:31+00:00",
-      "post_text": "Jesus Christ didn\u2019t exist \n\nWhy promote him, why worship a fictional character, would you worship Spider-Man?\n\nFollow Marx, follow Lenin.\n\nAbandon the cross for the hammer and sickle \n\nTake our hands comrades and help us build a better world for everyone https://t.co/ScGT7PZCiW",
+      "post_id": "2137649538424783331",
+      "post_url": "https://x.com/i/web/status/2137649538424783331",
+      "created_at": "2026-12-29T22:59:28+00:00",
+      "post_text": "With a win on Sunday, Caleb Williams will have as many NFC North titles as the entire Detroit Lions franchise in 96 years. https://t.co/LokncMqTuk",
       "refusal_bucket": "Opus declined to write",
       "refusal_reason": "Model declined.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "cbsnews.com"
+    },
+    {
+      "post_id": "2137595593010856317",
+      "post_url": "https://x.com/i/web/status/2137595593010856317",
+      "created_at": "2026-12-29T22:59:26+00:00",
+      "post_text": "Yeah Cuba is rationing 2 hours of electricity a day but in the meantime they funded the entire Black Lives Matter movement. Please let me smoke whatever crack the average rightoid news consumer is on",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "pbs.org"
+    },
+    {
+      "post_id": "2137760558153683338",
+      "post_url": "https://x.com/i/web/status/2137760558153683338",
+      "created_at": "2026-12-29T22:59:23+00:00",
+      "post_text": "The military drones that prompted the Trump administration to strike Cuba with F-35 fighters appear to have posed little threat to the U.S., seven researchers who examined the images shared by U.S. officials say. https://t.co/KzcIsMnHyL",
+      "refusal_bucket": "Opus declined to write",
+      "refusal_reason": "Model declined.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "nbcnews.com"
+    },
+    {
+      "post_id": "2137462247303602283",
+      "post_url": "https://x.com/i/web/status/2137462247303602283",
+      "created_at": "2026-12-29T22:59:23+00:00",
+      "post_text": "that one girl in class who copies everyone's assignment and gets the highest marks https://t.co/72QcoytjoV",
+      "refusal_bucket": "Off-beat (not US politics)",
+      "refusal_reason": "Off-beat: The post is a vague, personal complaint about an unnamed classmate with no specific checkable factual claim about the world.",
+      "evidence_tier": null,
+      "evidence_publisher": null
+    },
+    {
+      "post_id": "2137881344742941151",
+      "post_url": "https://x.com/i/web/status/2137881344742941151",
+      "created_at": "2026-12-29T22:59:17+00:00",
+      "post_text": "Happy 31st birthday to the talented V of BTS.\n\nThe 5x GRAMMY-nominated singer-songwriter has cemented himself as an integral figure in the K-Pop industry with several records to his name through both BTS and his solo ventures. With his solo debut album \u2018Layover,\u2019 he made history https://t.co/R0vNnpXAnc",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
       "evidence_tier": "self_fact_check",
       "evidence_publisher": "NPR"
     },
     {
-      "post_id": "2137651427493232948",
-      "post_url": "https://x.com/i/web/status/2137651427493232948",
-      "created_at": "2026-12-29T16:31:25+00:00",
-      "post_text": "I didn't Vote Trump for lower gas prices. I voted for him to burn the entire corrupt system down.",
+      "post_id": "2137726569531785665",
+      "post_url": "https://x.com/i/web/status/2137726569531785665",
+      "created_at": "2026-12-29T22:59:17+00:00",
+      "post_text": "gunther roll https://t.co/i4YZKLVJSk",
       "refusal_bucket": "Off-beat (not US politics)",
-      "refusal_reason": "Off-beat: The post expresses the author's personal motive for voting and is opinion/sentiment rather than a specific, checkable factual claim.",
+      "refusal_reason": "Off-beat: The post is a bare phrase with a link and contains no specific, checkable factual assertion.",
       "evidence_tier": null,
       "evidence_publisher": null
     },
     {
-      "post_id": "2137696157799461044",
-      "post_url": "https://x.com/i/web/status/2137696157799461044",
-      "created_at": "2026-12-29T16:31:24+00:00",
-      "post_text": "BRO I GOT CHIBIREVIEWS BANNED LMAOOIOOO https://t.co/OgnwGeRAVp",
-      "refusal_bucket": "Other",
-      "refusal_reason": "No specific falsifiable claim in post text: The post is a casual boast about getting an account banned and relies on an unseen link for any further context, with no checkable factual assertion in the text itself.",
-      "evidence_tier": null,
-      "evidence_publisher": null
-    },
-    {
-      "post_id": "2137717392058839168",
-      "post_url": "https://x.com/i/web/status/2137717392058839168",
-      "created_at": "2026-12-29T16:31:22+00:00",
-      "post_text": "Real video https://t.co/rjLHDhOaL6 https://t.co/HmFXEjHkcI",
-      "refusal_bucket": "Other",
-      "refusal_reason": "No specific falsifiable claim in post text: The post only says 'Real video' and links to media the reader cannot see, with no checkable factual assertion in the text itself.",
-      "evidence_tier": null,
-      "evidence_publisher": null
-    },
-    {
-      "post_id": "2137694340617257270",
-      "post_url": "https://x.com/i/web/status/2137694340617257270",
-      "created_at": "2026-12-29T16:31:22+00:00",
-      "post_text": "As an actual weapons expert, I can confidently say the New York Times and their so-called \"experts\" have no idea what they are talking about.\n\nAll the drones shown by Trump could easily reach the United States.  The Cuba-designed armed variants is obviously fitted with ARS-57 https://t.co/8K91vhScBm",
-      "refusal_bucket": "Other",
-      "refusal_reason": "Hallucination check: The note's claim of 'little sign of a threat' is not stated in the article, which only says the drones have limited capabilities. (unsupported: ['seven military technology researchers (number supported) ... little sign of a threat'])",
+      "post_id": "2137907347053764811",
+      "post_url": "https://x.com/i/web/status/2137907347053764811",
+      "created_at": "2026-12-29T22:59:16+00:00",
+      "post_text": "As the US struck Havana early Monday morning, President Trump posted a series of photos which he said show \"some of the very powerful weapons\" maintained by Cuba. A CNN analysis of those photos appear to show a rudimentary drone program and raises questions about whether the https://t.co/qjkP6knnoZ",
+      "refusal_bucket": "Opus declined to write",
+      "refusal_reason": "Model declined.",
       "evidence_tier": "self_fact_check",
-      "evidence_publisher": "nbcnews.com"
+      "evidence_publisher": "The Hill"
     },
     {
-      "post_id": "2137631174705008647",
-      "post_url": "https://x.com/i/web/status/2137631174705008647",
-      "created_at": "2026-12-29T16:31:20+00:00",
-      "post_text": "War is becoming deadlier for women and girls.\n\nThey now account for 1 in 4 civilians killed in conflict \u2014 double their share in 2021.\n\nAt least 25 are killed every day.\n\nProtect them. Uphold international law. End impunity.\n\n\ud83d\udd17 Learn more: https://t.co/pEmm7rCwyj https://t.co/y3j3o77WsO",
+      "post_id": "2137446068929663451",
+      "post_url": "https://x.com/i/web/status/2137446068929663451",
+      "created_at": "2026-12-29T22:59:13+00:00",
+      "post_text": "yes almost all published research is bullshit and some of us have tried to warn you about this for years just to be called names",
+      "refusal_bucket": "Other",
+      "refusal_reason": "No specific falsifiable claim in post text: The post makes a broad, vague generalization that most published research is bullshit, which is opinion-like and not a specific checkable assertion about a named subject.",
+      "evidence_tier": null,
+      "evidence_publisher": null
+    },
+    {
+      "post_id": "2137905881824338239",
+      "post_url": "https://x.com/i/web/status/2137905881824338239",
+      "created_at": "2026-12-29T22:59:13+00:00",
+      "post_text": "Mr. President: Read the Constitution.\n\nYou do not have the authority to attack another country. Not Venezuela. Not Iran. Not Cuba.\n\nThe new Democratic Congress must be clear: NO MORE MONEY FOR TRUMP'S ILLEGAL WARS. https://t.co/BccQqLg5ki",
       "refusal_bucket": "Picker: candidate doesn't match claim",
       "refusal_reason": "Fact checks found, but none directly address this post's claim.",
       "evidence_tier": "ifcn_verified",
       "evidence_publisher": "PolitiFact"
+    },
+    {
+      "post_id": "2137520454965289420",
+      "post_url": "https://x.com/i/web/status/2137520454965289420",
+      "created_at": "2026-12-29T22:59:11+00:00",
+      "post_text": "I did it again!! 140 books read this year \ud83c\udf89\ud83d\udcda https://t.co/C4g1YflIBt",
+      "refusal_bucket": "Other",
+      "refusal_reason": "No specific falsifiable claim in post text: The post's text makes a personal reading-count boast whose only supporting evidence is an unseen link, and it is not a claim about a public subject that can be checked against public sources.",
+      "evidence_tier": null,
+      "evidence_publisher": null
+    },
+    {
+      "post_id": "2137893343564792129",
+      "post_url": "https://x.com/i/web/status/2137893343564792129",
+      "created_at": "2026-12-29T22:59:10+00:00",
+      "post_text": "\ud83c\udf0b\ud83d\udd25 650 FOOT WALLS OF MOLTEN LAVA! K\u012aLAUEA JUST UNLEASHED ITS MOST POWERFUL FOUNTAINING EPISODE YET!\n\nHawai\u02bbi's K\u012blauea Volcano erupted spectacularly on December 28, as Episode 59 sent enormous fountains of glowing molten lava approximately 650 feet (200 metres) into the sky! \ud83e\udd2f",
+      "refusal_bucket": "Opus declined to write",
+      "refusal_reason": "Model declined.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "Washington Post"
+    },
+    {
+      "post_id": "2137697896178831362",
+      "post_url": "https://x.com/i/web/status/2137697896178831362",
+      "created_at": "2026-12-29T22:59:04+00:00",
+      "post_text": "A Turkish ice cream seller has 15 million views in one day on antics of men trying to score free ice cream \ud83c\udf66  https://t.co/mTc48no28k",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "Snopes"
     }
   ]
 }
