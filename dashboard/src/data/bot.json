@@ -1,25 +1,25 @@
 {
-  "generated_at": "2027-01-02T00:03:11+00:00",
+  "generated_at": "2027-01-02T12:03:29+00:00",
   "totals": {
-    "posts": 13465,
-    "off_beat": 4968,
-    "evidence_searched": 8497,
-    "evidence_found": 6096,
+    "posts": 13561,
+    "off_beat": 4985,
+    "evidence_searched": 8576,
+    "evidence_found": 6152,
     "notes_written": 102,
     "submitted": 102
   },
   "funnel": [
     {
       "label": "Eligible posts seen",
-      "count": 13465
+      "count": 13561
     },
     {
       "label": "On-beat (US politics)",
-      "count": 8497
+      "count": 8576
     },
     {
       "label": "Evidence found",
-      "count": 6096
+      "count": 6152
     },
     {
       "label": "Note drafted",
@@ -561,33 +561,33 @@
     },
     {
       "day": "2027-01-02",
-      "posts": 98,
+      "posts": 194,
       "submitted": 0,
       "queued": 0,
-      "refused": 98,
+      "refused": 194,
       "errors": 0
     }
   ],
   "refusal_buckets": [
     {
       "bucket": "Off-beat (not US politics)",
-      "count": 4968
+      "count": 4985
     },
     {
       "bucket": "Opus declined to write",
-      "count": 3502
+      "count": 3525
     },
     {
       "bucket": "Other",
-      "count": 2499
+      "count": 2524
     },
     {
       "bucket": "Picker: candidate doesn't match claim",
-      "count": 2257
+      "count": 2287
     },
     {
       "bucket": "URL validator rejected (hallucination guard)",
-      "count": 109
+      "count": 110
     },
     {
       "bucket": "No fact-check found",
@@ -600,16 +600,16 @@
   ],
   "evidence_tiers": [
     {
+      "tier": "self_fact_check",
+      "count": 2683
+    },
+    {
       "tier": "x_post",
       "count": 2659
     },
     {
-      "tier": "self_fact_check",
-      "count": 2642
-    },
-    {
       "tier": "ifcn_verified",
-      "count": 791
+      "count": 806
     }
   ],
   "notes": [
@@ -2253,252 +2253,252 @@
   ],
   "recent_refusals": [
     {
-      "post_id": "2138790598186553541",
-      "post_url": "https://x.com/i/web/status/2138790598186553541",
-      "created_at": "2027-01-02T00:03:09+00:00",
-      "post_text": "The BRITISH firework ceremony for new years in front of the LONDON eye featuring no English musicians, just American and Bollywood shite \ud83d\udc4d",
-      "refusal_bucket": "Picker: candidate doesn't match claim",
-      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "ifcn_verified",
-      "evidence_publisher": "PolitiFact"
-    },
-    {
-      "post_id": "2138671522764173616",
-      "post_url": "https://x.com/i/web/status/2138671522764173616",
-      "created_at": "2027-01-02T00:03:07+00:00",
-      "post_text": "\ud83c\uddfa\ud83c\uddf2 Texas Democrats to officially ban child marriage. https://t.co/lHb0pIRlHN",
+      "post_id": "2139072060978556937",
+      "post_url": "https://x.com/i/web/status/2139072060978556937",
+      "created_at": "2027-01-02T12:03:25+00:00",
+      "post_text": "The Rose Bowl was played as scheduled after Japan attacked Pearl Harbor in WWII, but it\u2019s now postponed because of little rain in 2027.\n\nWe used to be a proper country. https://t.co/aLzCyFRY9N",
       "refusal_bucket": "Opus declined to write",
       "refusal_reason": "Model declined.",
       "evidence_tier": "self_fact_check",
-      "evidence_publisher": "houstonchronicle.com"
+      "evidence_publisher": "NPR"
     },
     {
-      "post_id": "2138977936036552997",
-      "post_url": "https://x.com/i/web/status/2138977936036552997",
-      "created_at": "2027-01-02T00:03:05+00:00",
-      "post_text": "Americans in gerneral are taller than rest of the world. https://t.co/ownbTKEZ7f",
+      "post_id": "2139177638933430477",
+      "post_url": "https://x.com/i/web/status/2139177638933430477",
+      "created_at": "2027-01-02T12:03:22+00:00",
+      "post_text": "You can't aerosolize fentanyl. Stop with the bullshit. https://t.co/pKVi0XFpdH",
       "refusal_bucket": "Other",
-      "refusal_reason": "evaluate_note: claim_opinion_score -1.808 below 0.50 floor",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "cbsnews.com"
-    },
-    {
-      "post_id": "2139029242662854898",
-      "post_url": "https://x.com/i/web/status/2139029242662854898",
-      "created_at": "2027-01-02T00:03:00+00:00",
-      "post_text": "BREAKING: US intelligence did not believe there was imminent threat from Cuban drones before Havana airstrike\nhttps://t.co/iJIrl7aCDw",
-      "refusal_bucket": "Opus declined to write",
-      "refusal_reason": "Model declined.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "pbs.org"
-    },
-    {
-      "post_id": "2138824593590915459",
-      "post_url": "https://x.com/i/web/status/2138824593590915459",
-      "created_at": "2027-01-02T00:02:58+00:00",
-      "post_text": "French activist falls from a monument and dies while trying to put up a Palestinian flag\u2026\u2026.\n\nRest in peace\u2026.. https://t.co/qSVQGx38CA",
-      "refusal_bucket": "Picker: candidate doesn't match claim",
-      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "ifcn_verified",
-      "evidence_publisher": "PolitiFact"
-    },
-    {
-      "post_id": "2139001809465123087",
-      "post_url": "https://x.com/i/web/status/2139001809465123087",
-      "created_at": "2027-01-02T00:02:57+00:00",
-      "post_text": "Your daily reminder that \"Ai detectors\" are dogshit &amp; actively ruin lives because of how inaccurate they are &amp; will always be. https://t.co/X0GEFwaW6V",
-      "refusal_bucket": "Opus declined to write",
-      "refusal_reason": "Model declined.",
+      "refusal_reason": "evaluate_note: claim_opinion_score -0.419 below 0.50 floor",
       "evidence_tier": "self_fact_check",
       "evidence_publisher": "pmc.ncbi.nlm.nih.gov"
     },
     {
-      "post_id": "2138919897530831136",
-      "post_url": "https://x.com/i/web/status/2138919897530831136",
-      "created_at": "2027-01-02T00:02:56+00:00",
-      "post_text": "Ten Palestinians were killed by Israel in Gaza during the first hours of 2027\u2014all of them civilians, including children.\n\nWhile the world celebrates the New Year with fireworks, Israel celebrates by shedding Palestinian blood\u2014and the world does nothing. https://t.co/kVin2ZFJVO",
+      "post_id": "2139204188575826334",
+      "post_url": "https://x.com/i/web/status/2139204188575826334",
+      "created_at": "2027-01-02T12:03:12+00:00",
+      "post_text": "The U.S. and Israeli strikes on Iran mark a catastrophic escalation of an illegal war of aggression.\n\nThe American people do not want another endless war in the Middle East. New Yorkers do not want their government pursuing regime change abroad. They want lower costs, affordable",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "ifcn_verified",
+      "evidence_publisher": "PolitiFact"
+    },
+    {
+      "post_id": "2139148268898767174",
+      "post_url": "https://x.com/i/web/status/2139148268898767174",
+      "created_at": "2027-01-02T12:03:10+00:00",
+      "post_text": "\ud83d\udea8 BREAKING NEWS | Iranian State TV:\n\nIranian armed forces have begun launching missiles toward multiple targets. https://t.co/aVUbnGHhQj",
       "refusal_bucket": "Opus declined to write",
       "refusal_reason": "Model declined.",
       "evidence_tier": "self_fact_check",
-      "evidence_publisher": "Washington Post"
+      "evidence_publisher": "The Hill"
     },
     {
-      "post_id": "2138638304044335400",
-      "post_url": "https://x.com/i/web/status/2138638304044335400",
-      "created_at": "2027-01-02T00:02:53+00:00",
-      "post_text": "Not saying I'm a conspiracy theorist, but...\n\n\ud83d\udc47\ud83d\udc47\ud83d\udc47 https://t.co/0o56sMAy5C",
-      "refusal_bucket": "Off-beat (not US politics)",
-      "refusal_reason": "Off-beat: The post is a vague teaser with no stated factual claim; the only substance is a link and an unspecified 'conspiracy' hint, so there is nothing concrete to check.",
-      "evidence_tier": null,
-      "evidence_publisher": null
-    },
-    {
-      "post_id": "2138430642362691841",
-      "post_url": "https://x.com/i/web/status/2138430642362691841",
-      "created_at": "2027-01-02T00:02:52+00:00",
-      "post_text": "They colonized Puerto Rico in 1898. It\u2019s 2026 and the island struggles with power, water and other basic needs. \n\nDo you really think they are liberating Cuba? Grow up.",
+      "post_id": "2139195575618969614",
+      "post_url": "https://x.com/i/web/status/2139195575618969614",
+      "created_at": "2027-01-02T12:03:06+00:00",
+      "post_text": "BREAKING: The Canadian Military is on HIGH ALERT.\n\nFears about an American bombing on a major Canadian city are rising after both Cuba and Iran were struck in the last week.",
       "refusal_bucket": "Picker: candidate doesn't match claim",
       "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "nbcnews.com"
+      "evidence_tier": "ifcn_verified",
+      "evidence_publisher": "PolitiFact"
     },
     {
-      "post_id": "2138433426122224004",
-      "post_url": "https://x.com/i/web/status/2138433426122224004",
-      "created_at": "2027-01-02T00:02:52+00:00",
-      "post_text": "At some point, you have to outgrow the whole \u201cI\u2019m loud and childish, therefore I\u2019m entertaining\u201d persona.\n\nYou\u2019re a grown adult. Other people are trying to enjoy their meals, not participate in your Twitch stream.\n\nBeing a content creator doesn\u2019t exempt you from basic public https://t.co/SwJccDWTlG",
-      "refusal_bucket": "Off-beat (not US politics)",
-      "refusal_reason": "Off-beat: The post is opinion and criticism of someone's persona and behavior, with no specific checkable factual claim about the world.",
-      "evidence_tier": null,
-      "evidence_publisher": null
-    },
-    {
-      "post_id": "2139049042545869289",
-      "post_url": "https://x.com/i/web/status/2139049042545869289",
-      "created_at": "2027-01-02T00:02:49+00:00",
-      "post_text": "We bombed a factory that makes... cooking stoves. We bombed a foreign sovereign nation (an act of war under international law) ... to destroy cooking stoves. We discarded the rule of law ... to destroy cooking stoves. We have to stop the idiots in charge. Incidentally, the idiots https://t.co/UHYrmgryq9",
+      "post_id": "2139162716044460471",
+      "post_url": "https://x.com/i/web/status/2139162716044460471",
+      "created_at": "2027-01-02T12:02:59+00:00",
+      "post_text": "BREAKING: Donald Trump plans to delay the sitting of Congress by declaring MARTIAL LAW, according to reports.\n\nFurther strikes on Cuba, Iran, and possibly Canada are being planned as we speak.",
       "refusal_bucket": "Opus declined to write",
       "refusal_reason": "Model declined.",
       "evidence_tier": "self_fact_check",
       "evidence_publisher": "Snopes"
     },
     {
-      "post_id": "2139060562726162435",
-      "post_url": "https://x.com/i/web/status/2139060562726162435",
-      "created_at": "2027-01-02T00:02:45+00:00",
-      "post_text": "Speaker-elect Hakeem Jeffries is right.\n\nWe must pause the development of advanced AI to protect the American people.\n\nI look forward to working with my colleagues in the House and the Senate to make that happen. https://t.co/aYgw79YZmD",
+      "post_id": "2139166574196195820",
+      "post_url": "https://x.com/i/web/status/2139166574196195820",
+      "created_at": "2027-01-02T12:02:57+00:00",
+      "post_text": "\ud83d\udea8BREAKING: A pro-Palestinian activist has vandalized Vincent van Gogh\u2019s painting \u201cThe Starry Night\u201d at the Museum of Modern Art  in NYC. https://t.co/zpbszKV8Ca",
       "refusal_bucket": "Picker: candidate doesn't match claim",
       "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "ifcn_verified",
-      "evidence_publisher": "PolitiFact"
-    },
-    {
-      "post_id": "2138958357922779253",
-      "post_url": "https://x.com/i/web/status/2138958357922779253",
-      "created_at": "2027-01-02T00:02:42+00:00",
-      "post_text": "\ud83d\udea8Update: Mexico\u2019s Cartel controlled President Claudia Sheinbaum tells President Trump to fight drug trafficking in America and leave Drug Cartels in Mexico alone! This comes as President Trump declares he\u2019s ready to take his War on Narco Terrorist to their land based operations",
-      "refusal_bucket": "Picker: candidate doesn't match claim",
-      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "ifcn_verified",
-      "evidence_publisher": "PolitiFact"
-    },
-    {
-      "post_id": "2139024288292192309",
-      "post_url": "https://x.com/i/web/status/2139024288292192309",
-      "created_at": "2027-01-02T00:02:40+00:00",
-      "post_text": "For the first time in more than 25 years, an entire calendar year passed without a single rocket from Gaza crossing into Israel.\n\nAn encouraging milestone after many years of suffering.\n\nMuch work remains in 2027 to make this progress permanent and build a future where Israeli https://t.co/s6RQKLCRdc",
-      "refusal_bucket": "Picker: candidate doesn't match claim",
-      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "ifcn_verified",
-      "evidence_publisher": "PolitiFact"
-    },
-    {
-      "post_id": "2138989157678502250",
-      "post_url": "https://x.com/i/web/status/2138989157678502250",
-      "created_at": "2027-01-02T00:02:39+00:00",
-      "post_text": "\ud83d\udea8\ud83d\udea8 BREAKING: Venezuela\u2019s former Chief of National Intelligence Hugo Carvajal has OFFICIALLY RELEASED every U.S. Senator who is on THE VENEZUELA LIST of politicians who have been receiving MILLIONS OF DOLLARS IN KICKBACKS from the Maduro regime and Venezuelan drug trafficking",
-      "refusal_bucket": "Other",
-      "refusal_reason": "evaluate_note: claim_opinion_score -0.402 below 0.50 floor",
       "evidence_tier": "self_fact_check",
-      "evidence_publisher": "Lead Stories"
+      "evidence_publisher": "The Hill"
     },
     {
-      "post_id": "2139035945152258317",
-      "post_url": "https://x.com/i/web/status/2139035945152258317",
-      "created_at": "2027-01-02T00:02:32+00:00",
-      "post_text": "THEY WERE A LESBIAN COUPLE??!! I thought they were cousins or something like that https://t.co/jJFAYLc2h3",
+      "post_id": "2139181667382173845",
+      "post_url": "https://x.com/i/web/status/2139181667382173845",
+      "created_at": "2027-01-02T12:02:55+00:00",
+      "post_text": "\ud83d\udd34The list of assassinations carried out by Israel and the US in Iran tonight\ud83d\udd34\n- Iran's leader: Mojtaba Khamenei\n- Chief of the General Staff: Ali Abdollahi\n- Deputy Chief of the General Staff: Kioumars Heydari\n- Commander-in-Chief of the Army: Amir Hatami\n- Commander of the https://t.co/7HAirJcgnn",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "ifcn_verified",
+      "evidence_publisher": "PolitiFact"
+    },
+    {
+      "post_id": "2138988140291567916",
+      "post_url": "https://x.com/i/web/status/2138988140291567916",
+      "created_at": "2027-01-02T12:02:53+00:00",
+      "post_text": "Almost EVERYONE I KNOW that took the COVID shots are suffering health issues, have had a stroke, or several, dead by stroke, Cancer or Heart Attack.  This isn't hyperbole either",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "ifcn_verified",
+      "evidence_publisher": "PolitiFact"
+    },
+    {
+      "post_id": "2139187780836360235",
+      "post_url": "https://x.com/i/web/status/2139187780836360235",
+      "created_at": "2027-01-02T12:02:51+00:00",
+      "post_text": "Footage, from a Southern Lebanese viewpoint, reportedly showing a wave of Iranian ballistic missile against Northern Israel, with the majority of them appearing to be intercepted. https://t.co/qYNqaRcWq9",
       "refusal_bucket": "Other",
-      "refusal_reason": "No specific falsifiable claim in post text: The post is a reaction to an unseen link and names no specific subject or checkable assertion in its text.",
+      "refusal_reason": "No specific falsifiable claim in post text: The post describes footage 'reportedly' showing a missile wave and interceptions, but the factual assertion depends on viewing the linked video, which the reader cannot verify from the text alone.",
       "evidence_tier": null,
       "evidence_publisher": null
     },
     {
-      "post_id": "2138747281579098483",
-      "post_url": "https://x.com/i/web/status/2138747281579098483",
-      "created_at": "2027-01-02T00:02:31+00:00",
-      "post_text": "Muslims lived in Spain for 800 years without harming anyone. When it fell into the hands of the Christians, they killed everyone there. The Crusades were against Islam, and we in our country live with Christians without harming them in any way. Do you know who your father is? https://t.co/Ddxj9NQrah",
+      "post_id": "2139140433129161020",
+      "post_url": "https://x.com/i/web/status/2139140433129161020",
+      "created_at": "2027-01-02T12:02:51+00:00",
+      "post_text": "Shout out to Hakeem Jeffries and Chuck Schumer who had the opportunity to fully defund Trump\u2019s illegal terrorist war against Iran in December and decided not to. Resign in disgrace and let real democrats take over.",
+      "refusal_bucket": "Opus declined to write",
+      "refusal_reason": "Model declined.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "Washington Post"
+    },
+    {
+      "post_id": "2139190957706989747",
+      "post_url": "https://x.com/i/web/status/2139190957706989747",
+      "created_at": "2027-01-02T12:02:49+00:00",
+      "post_text": "To take out the entire deck of cards simultaneously is truly an incredible feat. Otherworldly. Iran's intelligence services have clearly been infiltrated at the highest of levels. Unbelievable work here by our joint military planners. DOW &amp; IDF operating at the highest level. https://t.co/cBjZ1s1GWL",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "nbcnews.com"
+    },
+    {
+      "post_id": "2139039751206584571",
+      "post_url": "https://x.com/i/web/status/2139039751206584571",
+      "created_at": "2027-01-02T12:02:42+00:00",
+      "post_text": "World War III\n2027-2030.",
+      "refusal_bucket": "Off-beat (not US politics)",
+      "refusal_reason": "Off-beat: The post is a vague prediction of a future war with no specific, checkable factual assertion about past or present events.",
+      "evidence_tier": null,
+      "evidence_publisher": null
+    },
+    {
+      "post_id": "2139003295251497002",
+      "post_url": "https://x.com/i/web/status/2139003295251497002",
+      "created_at": "2027-01-02T12:02:41+00:00",
+      "post_text": "This is why you don\u2019t walk away from abandoned cars when you see them in #GTA6 https://t.co/rsnaSCd9Pl",
+      "refusal_bucket": "Other",
+      "refusal_reason": "No specific falsifiable claim in post text: The post is a joke about a video game (GTA6) and gestures at an unseen linked image with no checkable real-world factual assertion.",
+      "evidence_tier": null,
+      "evidence_publisher": null
+    },
+    {
+      "post_id": "2139179357713412407",
+      "post_url": "https://x.com/i/web/status/2139179357713412407",
+      "created_at": "2027-01-02T12:02:41+00:00",
+      "post_text": "Absolutely unreal footage on Fox News.  https://t.co/1rxCJgBTzX",
+      "refusal_bucket": "Off-beat (not US politics)",
+      "refusal_reason": "Off-beat: The post is a vague reaction calling footage 'unreal' with a link, with no specific checkable factual assertion stated in the text.",
+      "evidence_tier": null,
+      "evidence_publisher": null
+    },
+    {
+      "post_id": "2139075971927957613",
+      "post_url": "https://x.com/i/web/status/2139075971927957613",
+      "created_at": "2027-01-02T12:02:39+00:00",
+      "post_text": "HO-LEE-F***!! ... Opus 5.6  just one-shotted this in a single prompt! \ud83d\ude32\ud83e\udd2f\ud83d\udca5\n\nJust a single session was able to launch over 29k+ agents on it's own to fully construct this futuristic survival shooter i've been planning for YEARS! WTFFFF \n\nEven if it\u2019s still a bit rough around the https://t.co/WMXZCyjQpN",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "cnbc.com"
+    },
+    {
+      "post_id": "2139108273345466412",
+      "post_url": "https://x.com/i/web/status/2139108273345466412",
+      "created_at": "2027-01-02T12:02:39+00:00",
+      "post_text": "Dating History of Kyle Busch (1972-2026) - His Complete Love Journey through the years ... RIP Legend https://t.co/ZF1xhg8x9o",
+      "refusal_bucket": "Other",
+      "refusal_reason": "No specific falsifiable claim in post text: The post's text is a headline-style reference to a dating history article and an RIP message, with the substance of the claim residing only in the unseen link rather than in the post words themselves.",
+      "evidence_tier": null,
+      "evidence_publisher": null
+    },
+    {
+      "post_id": "2139089768353038396",
+      "post_url": "https://x.com/i/web/status/2139089768353038396",
+      "created_at": "2027-01-02T12:02:38+00:00",
+      "post_text": "Ron DeSantis just defunded the police statewide, and Republicans are talking about it like it's some enormous W.\n\nIncredible. https://t.co/52UyryQPM2",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "PolitiFact"
+    },
+    {
+      "post_id": "2139181042007458285",
+      "post_url": "https://x.com/i/web/status/2139181042007458285",
+      "created_at": "2027-01-02T12:02:38+00:00",
+      "post_text": "AMERICA KILLED A 2-YEAR-OLD BOY WITH THE \u2018MOTHER OF ALL BOMBS\u2019 HOURS AGO. \n\nABSOLUTELY DISGUSTING!",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "ifcn_verified",
+      "evidence_publisher": "PolitiFact"
+    },
+    {
+      "post_id": "2139116674431562062",
+      "post_url": "https://x.com/i/web/status/2139116674431562062",
+      "created_at": "2027-01-02T12:02:37+00:00",
+      "post_text": "Wow - the personal attack on my post...\n\nAre you people from another planet? Are you blind?\n\nKevin Warsh: + 2%, we really have to cleanse the system and send all these delusional people back to school. https://t.co/aQUdo0835t https://t.co/7ADfd4SZKY",
+      "refusal_bucket": "Picker: candidate doesn't match claim",
+      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
+      "evidence_tier": "ifcn_verified",
+      "evidence_publisher": "PolitiFact"
+    },
+    {
+      "post_id": "2139060794037813400",
+      "post_url": "https://x.com/i/web/status/2139060794037813400",
+      "created_at": "2027-01-02T12:02:34+00:00",
+      "post_text": "The letter to Congress, signed by the heads of the CIA, NSA, DIA, and the Office of the Director of National Intelligence, is a remarkable document. Intended to substantiate Washington\u2019s accusations against Cuba, it inadvertently demonstrates how little legal ground the United https://t.co/0Jojndy1Jv",
       "refusal_bucket": "Opus declined to write",
       "refusal_reason": "Model declined.",
       "evidence_tier": "self_fact_check",
       "evidence_publisher": "pbs.org"
     },
     {
-      "post_id": "2138749564865634351",
-      "post_url": "https://x.com/i/web/status/2138749564865634351",
-      "created_at": "2027-01-02T00:02:31+00:00",
-      "post_text": "Reminder: Kim Jong-il runs a democracy. You have to be mind raped into believing that the country called \u201cDemocratic People\u2019s Republic of Korea\u201d is communist. \n\nClown take. https://t.co/hnBLDk4Xpp",
-      "refusal_bucket": "Opus declined to write",
-      "refusal_reason": "Model declined.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "tile.loc.gov"
-    },
-    {
-      "post_id": "2139060610658611470",
-      "post_url": "https://x.com/i/web/status/2139060610658611470",
-      "created_at": "2027-01-02T00:02:29+00:00",
-      "post_text": "\ud83d\udea8 | Katy Perry's joins Adele as the only female artists to have debuted in the 2000s to have at least one song from ALL of their albums charting on Spotify Global. \n\n\u2014 They did it with solo songs! https://t.co/9MhImnczmM",
-      "refusal_bucket": "Picker: candidate doesn't match claim",
-      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "NPR"
-    },
-    {
-      "post_id": "2139030791980007642",
-      "post_url": "https://x.com/i/web/status/2139030791980007642",
-      "created_at": "2027-01-02T00:02:29+00:00",
-      "post_text": "Whistleblower retracts all his allegations against Peter Obi https://t.co/9dHZkpp3g2",
-      "refusal_bucket": "Picker: candidate doesn't match claim",
-      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "judiciary.house.gov"
-    },
-    {
-      "post_id": "2139064373448446060",
-      "post_url": "https://x.com/i/web/status/2139064373448446060",
-      "created_at": "2027-01-02T00:02:28+00:00",
-      "post_text": "John McEntee admits the photo appearing to be him at the wall in Jerusalem in 2017 is probably him.\n\nWatch his full comments from his stream today addressing the issue. https://t.co/Hpy4pVTFhw https://t.co/2gObDOCSJs",
-      "refusal_bucket": "Picker: candidate doesn't match claim",
-      "refusal_reason": "Fact checks found, but none directly address this post's claim.",
-      "evidence_tier": "self_fact_check",
-      "evidence_publisher": "Washington Post"
-    },
-    {
-      "post_id": "2138826691778642261",
-      "post_url": "https://x.com/i/web/status/2138826691778642261",
-      "created_at": "2027-01-02T00:02:28+00:00",
-      "post_text": "Islamic music. https://t.co/4kDwZx6c5c",
-      "refusal_bucket": "Off-beat (not US politics)",
-      "refusal_reason": "Off-beat: The post is a bare topic label with a link and makes no specific factual assertion that could be checked.",
-      "evidence_tier": null,
-      "evidence_publisher": null
-    },
-    {
-      "post_id": "2138672408508641401",
-      "post_url": "https://x.com/i/web/status/2138672408508641401",
-      "created_at": "2027-01-02T00:02:25+00:00",
-      "post_text": "The USSR saved humanity from Fascism. \n\nNever forget that.  https://t.co/jVSO2LFzXM",
+      "post_id": "2139162994001019189",
+      "post_url": "https://x.com/i/web/status/2139162994001019189",
+      "created_at": "2027-01-02T12:02:22+00:00",
+      "post_text": "@PinoAmericano Actually, you're fighting sanity\n\naerosolized fentanyl?\n\nYou are at greater risk from Iranian ESP",
       "refusal_bucket": "Other",
-      "refusal_reason": "No specific falsifiable claim in post text: The post makes a sweeping evaluative judgment that the USSR 'saved humanity from Fascism' without specific, checkable details, and the linked media cannot be viewed.",
+      "refusal_reason": "No specific falsifiable claim in post text: The post is a vague reaction with fragmentary phrases and no clear, checkable assertion about a named subject; it also appears to reference unseen context or media.",
       "evidence_tier": null,
       "evidence_publisher": null
     },
     {
-      "post_id": "2139033020959011177",
-      "post_url": "https://x.com/i/web/status/2139033020959011177",
-      "created_at": "2027-01-02T00:02:22+00:00",
-      "post_text": "The communist threat will be defeated.",
-      "refusal_bucket": "Off-beat (not US politics)",
-      "refusal_reason": "Off-beat: The post is a prediction or value judgment about a future outcome, with no specific, checkable factual assertion about the present or past.",
-      "evidence_tier": null,
-      "evidence_publisher": null
+      "post_id": "2139032205124886961",
+      "post_url": "https://x.com/i/web/status/2139032205124886961",
+      "created_at": "2027-01-02T12:02:20+00:00",
+      "post_text": "Today is January 1, 2027 and this is a daily reminder that Donald J. Trump is Constitutionally Eligible to serve a Third Term as President of the United States of America. https://t.co/KahKUsbHK6",
+      "refusal_bucket": "URL validator rejected (hallucination guard)",
+      "refusal_reason": "url_liveness: HTTP 403",
+      "evidence_tier": "self_fact_check",
+      "evidence_publisher": "Axios"
     },
     {
-      "post_id": "2139014634837516746",
-      "post_url": "https://x.com/i/web/status/2139014634837516746",
-      "created_at": "2027-01-02T00:02:21+00:00",
-      "post_text": "The amount of photos in the #EpsteinFiles just prove these motherfuckers never thought they'd be caught. https://t.co/qHnZoebdLG",
+      "post_id": "2139008658231189628",
+      "post_url": "https://x.com/i/web/status/2139008658231189628",
+      "created_at": "2027-01-02T12:02:20+00:00",
+      "post_text": "No American has ever done this, not once, not ever. https://t.co/PfRMDTRlkc",
       "refusal_bucket": "Other",
-      "refusal_reason": "No specific falsifiable claim in post text: The post is vague commentary about 'the amount of photos' in the Epstein files with no specific named subject or checkable assertion, and its meaning depends on an unseen linked image.",
+      "refusal_reason": "No specific falsifiable claim in post text: The post makes a sweeping claim ('No American has ever done this') without naming the specific 'this', and the meaning depends on an unseen linked image or video.",
+      "evidence_tier": null,
+      "evidence_publisher": null
+    },
+    {
+      "post_id": "2139171225821679871",
+      "post_url": "https://x.com/i/web/status/2139171225821679871",
+      "created_at": "2027-01-02T12:02:19+00:00",
+      "post_text": "If you believe that aerosolized fentanyl is even theoretically physically possible, you deserve everything the shadow government does to us.",
+      "refusal_bucket": "Other",
+      "refusal_reason": "No specific falsifiable claim in post text: The post is an opinion-laden insult aimed at people who hold a belief, without itself asserting a specific verifiable fact beyond a vague reference to 'aerosolized fentanyl' being possible, which is a hedged 'theoretically' claim rather than a concrete factual assertion.",
       "evidence_tier": null,
       "evidence_publisher": null
     }
